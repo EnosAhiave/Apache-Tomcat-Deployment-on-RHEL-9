@@ -259,7 +259,7 @@ sudo systemctl enable --now tomcat          # Enable and start service
 sudo systemctl status tomcat --no-pager     # Verify service status
 
 sudo journalctl -u tomcat -n 50 --no-pager  # Review recent logs
-```
+
 sudo ss -lntp | grep :8080                  # Verify listening port
 
 curl -I http://127.0.0.1:8080              # Test local HTTP response
