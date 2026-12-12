@@ -3,6 +3,17 @@
 
 ---
 
+
+
+<img width="2547" height="2268" alt="Architecture Overview" src="https://github.com/user-attachments/assets/4c051f29-0b9e-4ec3-857d-7a5d7c1a1d75" />
+
+
+
+
+
+
+
+---
 ##  Objectives
 
 - Install OpenJDK 17
@@ -413,3 +424,6 @@ getenforce
 ## 📌 Outcome
 
 Tomcat 10.1 deployed successfully on RHEL 9 with Java 17. Service configured through systemd, automatically starts on boot, passes SELinux validation, and is accessible through FirewallD on port 8080.
+
+
+
