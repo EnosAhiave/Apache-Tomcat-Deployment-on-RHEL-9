@@ -177,7 +177,7 @@ ls -ld /var/lib/tomcat/*                     # Verify permissions
 
 ---
 
-## Step : Create the Systemd Service
+## Step 7: Create the Systemd Service
 
 **Purpose:** Manage Tomcat as a Linux service.
 
