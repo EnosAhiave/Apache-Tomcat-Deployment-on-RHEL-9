@@ -412,4 +412,4 @@ getenforce
 
 ## 📌 Outcome
 
-omcat 10.1 deployed successfully on RHEL 9 with Java 17. Service configured through systemd, automatically starts on boot, passes SELinux validation, and is accessible through FirewallD on port 8080.
+Tomcat 10.1 deployed successfully on RHEL 9 with Java 17. Service configured through systemd, automatically starts on boot, passes SELinux validation, and is accessible through FirewallD on port 8080.
