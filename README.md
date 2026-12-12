@@ -2,7 +2,7 @@
  This project demonstrates the deployment and management of Apache Tomcat 10.1 on Red Hat Enterprise Linux (RHEL) 9. The implementation follows enterprise Linux administration best practices, including Java installation, service account creation, systemd integration, firewall configuration, SELinux validation, and service troubleshooting.
 
 ---
-
+## Architecture Overview
 
 
 <img width="2547" height="2268" alt="Architecture Overview" src="https://github.com/user-attachments/assets/4c051f29-0b9e-4ec3-857d-7a5d7c1a1d75" />
