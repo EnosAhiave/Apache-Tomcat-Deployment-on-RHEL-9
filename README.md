@@ -412,4 +412,4 @@ getenforce
 
 ## 📌 Outcome
 
-Successfully deployed Apache Tomcat 10.1 on RHEL 9 using enterprise Linux administration best practices, including Java installation, service account management, systemd integration, firewall configuration, SELinux validation, and production-style troubleshooting procedures. 
+omcat 10.1 deployed successfully on RHEL 9 with Java 17. Service configured through systemd, automatically starts on boot, passes SELinux validation, and is accessible through FirewallD on port 8080.
