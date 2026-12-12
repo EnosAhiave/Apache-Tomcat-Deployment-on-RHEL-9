@@ -100,6 +100,7 @@ id tomcat                                       # Verify account creation
 ## Step 4: Select the latest available tomcat 10.1.x release
 
 https://tomcat.apache.org/download-10.cgi 
+
 https://downloads.apache.org/tomcat/tomcat-10/ 
 
 
